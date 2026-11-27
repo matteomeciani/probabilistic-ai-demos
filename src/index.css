@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[data-theme="original"] .demo-bayesian-optimization {
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0f0f1a 100%);
+}
+
+[data-theme="original"] .demo-bayesian-regression {
+  background: #0f172a;
+}
+
+[data-theme="original"] .demo-rl-visualization {
+  background: linear-gradient(to bottom right, #020617, #0f172a, #020617);
+}
+
+[data-theme="original"] .demo-rmax-visualization {
+  background: linear-gradient(180deg, #0c0c1e 0%, #1a1a3e 50%, #2d2d5a 100%);
+}
+
+[data-theme="original"] .demo-value-iteration {
+  background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+[data-theme="original"] .demo-variational-inference {
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #16213e 100%);
+}

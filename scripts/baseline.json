@@ -1,0 +1,46 @@
+{
+  "regression": {
+    "intercept": "0.251",
+    "slope": "0.560",
+    "slope_sd": "0.454",
+    "empty_slope_sd": "1.000"
+  },
+  "gp": {
+    "observations": "5",
+    "epistemic_variance": "0.626",
+    "noise_variance": "0.050"
+  },
+  "vi": {
+    "initial_kl": "2.570",
+    "final_kl": "0.236",
+    "final_elbo": "2.264"
+  },
+  "optimization": {
+    "best": "1.230",
+    "location": "0.80",
+    "bandit_pulls": "20"
+  },
+  "td_learning": {
+    "episode": "1",
+    "transitions_per_agent": "1"
+  },
+  "policy_iteration": {
+    "improvements": "7",
+    "start_value": "10.81"
+  },
+  "value_iteration": {
+    "sweeps": "10",
+    "max_delta": "0.000000",
+    "top_left": "0.52"
+  },
+  "rmax": {
+    "initial_unknown_q": "1000.0",
+    "episode_reward": "-12",
+    "steps": "12"
+  },
+  "dqn": {
+    "target": "11.71",
+    "prediction": "5.15",
+    "squared_error": "43.034"
+  }
+}
