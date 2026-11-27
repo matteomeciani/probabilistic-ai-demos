@@ -158,14 +158,6 @@ Follow a transition from replay to a squared-error calculation. The target, pred
 
 [Implementation](src/demos/dqn_visualization.jsx)
 
-## What came from the project
-
-Matteo Meciani is credited in the original launcher and Git history. The project contains the demo logic, interactive controls and visualizations. The original launcher describes the demonstrations as fully AI-generated. The source archive contains no separately identified course starter, assignment handout or report.
-
-This edition consolidates the two sets of demo files, adds the browser replay and captures its figures. The optimization reference now evaluates the plotted objective on its grid. The original label read “≈ 1.34 at x ≈ 4.7.” The reported UCB observation is unchanged. [Demo guide](src/demos/README.md) · [Figure gallery](assets/README.md)
-
-React renders the interface, Recharts draws the variational inference charts and Lucide supplies their control icons. The MIT license covers this project's own material to the extent its author holds the rights. Third-party components retain their own terms. [License](LICENSE) · [Third-party credits](THIRD_PARTY.md)
-
 ## References
 
 - Rasmussen and Williams, *Gaussian Processes for Machine Learning*, chapters 2 and 4. [Book](https://gaussianprocess.org/gpml/chapters/)
