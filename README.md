@@ -2,6 +2,8 @@
 
 Explore how observations change a prediction and how rewards change a policy in nine interactive browser demos.
 
+I built these nine interactive simulations to help me understand probabilistic AI and reinforcement learning while I was studying them. I developed the simulations entirely with AI and shared them so other students could experiment with the same ideas and deepen their own understanding.
+
 ![Value iteration propagates the goal reward through a five-by-five grid over ten sweeps](assets/value-iteration.gif)
 
 ## Results at a glance
